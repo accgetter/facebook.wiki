@@ -34,4 +34,5 @@ https://developers.facebook.com
 テスト用のURLを入力
 
 ## コメントモデレーション設定
+### mirroring 設定
 https://developers.facebook.com/tools/comments/
