@@ -1,4 +1,4 @@
-# Webサイトコメントデモレーションをする
+# Webサイトコメントモデレーション
 
 ## 1. アプリ作成
 
@@ -32,3 +32,6 @@ https://developers.facebook.com
 テストアプリの設定-ベーシックを表示  
 画面下部に「ウェブサイト」項目に  
 テスト用のURLを入力
+
+## コメントモデレーション設定
+https://developers.facebook.com/tools/comments/
